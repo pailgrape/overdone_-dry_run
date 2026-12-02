@@ -59,7 +59,7 @@ Right-click the game in Steam → **Properties** → **General** → paste into 
 
 ### Full Stack (Gamescope + FSR Upscaling + MangoHud + GameMode)
 ```bash
-gamemoderun gamescope -W 1920 -H 1080 -w 1280 -h 720 -r 60 -F fsr --mangoapp -- %command%
+gamemoderun gamescope -W 1920 -H 1080 -W 1280 -H 720 -r 60 -F fsr --mangoapp -- %command%
 ```
 
 | Flag | Purpose |
