@@ -65,8 +65,11 @@ gamemoderun gamescope -W 1920 -H 1080 -w 1280 -h 720 -r 60 -F fsr --mangoapp -- 
 | Flag | Purpose |
 |------|---------|
 | `gamemoderun` | Applies GameMode performance profile (CPU prioritization, renice, etc. on the Ryzen 9 5950X). |
-| `-W 1920 -H 1080` | Output display resolution (match your monitor). |
-| `-w 1280 -h 720` | Internal rendering resolution (lower for higher frame rates). |
+| `-w 1280 -h 720` | Internal rendering resolution (lower for higher frame rates). 720p (Full HD 16x9)	~2.07 MP |
+| `-W 1920 -H 1080` | Output display resolution (match your monitor). 1080p (Full HD 16x9)	1920 × 1080	~2.07 MP |
+| `-w 3840 -h 2160 | Consumer 4K (UHD 16x9)		~8.29 MP
+| `-w 4621 -h 2599 | Your Image / Screen (16x9)		~12.01 MP
+| `-w 5120 -h 2880 | Workshop (5K 16x9)		~14.75 MP
 | `-r 60` | Nested output refresh rate (change to 120/144/etc. as needed). |
 | `-F fsr` | Gamescope built-in AMD FSR spatial upscaler. |
 | `--mangoapp` | Injects MangoHud overlay into the Gamescope loop. |
